@@ -37,7 +37,10 @@ document.addEventListener('DOMContentLoaded', () => {
         "May your Christmas be wrapped in happiness and tied with love.",
         "Have a holly, jolly Christmas!",
         "Peace, Love, and Joy to you and your family.",
-        "Phuthitj wishes you a Merry Christmas and a Happy New Year!"
+        "Phuthitj wishes you a Merry Christmas and a Happy New Year!",
+        "สวัสดีวันสงกรานต์ง้าบ",
+        "ใครได้พรนี้ มาเอาตังกับพี่เบส 5/13",
+        "ขอให้สอบกลางภาคผ่านนร้า"
     ];
 
     const gingerbreadContainer = document.getElementById('gingerbread-container');
