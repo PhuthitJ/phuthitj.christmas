@@ -40,7 +40,8 @@ document.addEventListener('DOMContentLoaded', () => {
         "Phuthitj wishes you a Merry Christmas and a Happy New Year!",
         "สวัสดีวันสงกรานต์ง้าบ",
         "ใครได้พรนี้ มาเอาตังกับพี่เบส 5/13",
-        "ขอให้สอบกลางภาคผ่านนร้า"
+        "ขอให้สอบกลางภาคผ่านนร้า",
+        "ขอให้ถูกรางวัลที่ 1 น้า - พี่เข็ม"
     ];
 
     const gingerbreadContainer = document.getElementById('gingerbread-container');
